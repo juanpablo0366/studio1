@@ -1,0 +1,4 @@
+#fluent Guard#
+
+fluent Guard is a validation framework with a fluent interface. It's 
+means to be easy to validate multiple porperties on a model with as little code as possible
